@@ -38,5 +38,6 @@
       "text": "text",
       "url": "url"
     }
-  }
+  },
+  "orientation": "any"
 }
